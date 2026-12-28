@@ -2,7 +2,7 @@
 
 A Python Rock Paper Scissors game that uses your webcam and **MediaPipe hand tracking** to recognize hand gestures in real time.
 
-Play against the computer using physical hand gestures, keep track of your score, and discover a secret move!
+Play against the computer using physical hand gestures!
 
 ## Features
 
@@ -46,7 +46,7 @@ Play against the computer using physical hand gestures, keep track of your score
 Run the game:
 
 ```bash
-python main.py
+python rps.py
 ```
 
 Make sure your webcam is connected and allow camera access if prompted.
@@ -76,7 +76,7 @@ Make sure your webcam is connected and allow camera access if prompted.
 ## Project Structure
 
 ```text
-Rock-Paper-Scissors/
+rock-paper-scissors/
 │
 ├── rps.py
 ├── requirements.txt
