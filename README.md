@@ -78,7 +78,7 @@ Make sure your webcam is connected and allow camera access if prompted.
 ```text
 Rock-Paper-Scissors/
 │
-├── main.py
+├── rps.py
 ├── requirements.txt
 ├── hand_landmarker.task
 └── README.md
